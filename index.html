@@ -54,4 +54,105 @@ footer { text-align: center; padding: 40px; color: #6a5048; }
 const days = [
   { day: 1, title: "1. Luukku – Antautuminen", content: "Lule polvistuu eteesi ja toivottaa Valtiatar Rosalle rauhallista joulukuun alkua. Tänään alkaa antautuminen. Tänään alkaa suuri joulun odotus, joka huipentuu jouluaattoon. Kalenterissa on kuvia, lyhyitä videoita, musiikkia, yhteisiä muistoja jne. ja joitakin lupauksia. Jännittäviä hetkiä kalenterisi parissa." },
   { day: 2, title: "2. Luukku – Shibari", content: "Valtiatar Rosa, toinen piikkikoron askel kohti jouluaattoa. Orjasi antautuu köysillesi. Sido minut kauniisti ja anna odotuksen kasvaa." },
-  { day: 3, title: "3. Luukku – kelmutus", content: "Valtiatar, kolmas piikkikoron askel . Tiukasti, kerros kerrokselta. Kalvo puristaa joka 
+  { day: 3, title: "3. Luukku – kelmutus", content: "Valtiatar, kolmas piikkikoron askel. Tiukasti, kerros kerrokselta. Kalvo puristaa joka hengitystä, joka värähdystä, kunnes iho alkaa hikoilla sen alla ja sinä näet, miten orja pehmenee. Hän ei saa liikkua. Ei saa pyytää. Hän vain kestää, kunnes kalvo alkaa rapista ja sinä päätät, onko se tarpeeksi tiukka… vai pitääkö kääriä vielä yksi kierros. Jokainen isku vie lähemmäs jouluaattoa ja Sinun tahtoasi." },
+  { day: 4, title: "4. Luukku – Sling", content: "Valtiatar Rosa, neljäs piikkikoron askel. Yläkerran paratiisissa ketjut kiersivät kaikkialla. Sling piti auki, eikä pakoon päässyt. Yöllä alakertaan: pizza, kylpytakki ja punainen teddy. Rosa päätti, milloin ketjut irtosivat. Odotus kasvaa ja jouluaatto lähestyy." },
+  { day: 5, title: "5. Luukku – teräshäkki", content: "Valtiatar, viides piikkikoron askel. Teräshäkki lukkiutuu tiukasti, metallinen rengas puristaa joka liikkeen, joka ajatuksen. Lule ei saa koskettaa, ei saa helpotusta, ei saa edes unelmoida siitä. Rosa pitää avaimen. Hän vain kestää, tunti tunnilta, kunnes ilta tulee ja Rosa päättää, avataanko se… vai lukitaanko vielä pidemmäksi. Palvelen nöyrästi matkalla kohti jouluaattoa." },
+  { day: 6, title: "6. Luukku – Palvelus", content: "Valtiatar Rosa, kuudes piikkikoron askel. Mitä parhainta Suomen itsenäisyyspäivää. Tänään keskitytään ja rauhoitutaan 1 tai 2 kynttilää ikkunalla. Jokainen teko vie lähemmäs jouluaattoa." },
+  { day: 7, title: "7. Luukku – Ruoska", content: "Valtiatar, seitsemäs piikkikoron askel. Käytä ruoskaa orjaasi. Lasken iskut ja kiitän, jouluaatto lähestyy." },
+  { day: 8, title: "8. Luukku – Pegging", content: "Valtiatar Rosa, kahdeksas piikkikoron askel. Ota orjasi kokonaan. Antaudun Sinulle matkalla kohti jouluaattoa." },
+  { day: 9, title: "9. Luukku – Hiljaisuus", content: "Valtiatar, yhdeksäs piikkikoron askel. Orja vaikenee ja kuuntelee. Hiljaisuus vie lähemmäs jouluaattoa." },
+  { day: 10, title: "10. Luukku – Shibari 2", content: "Valtiatar Rosa, kymmenes piikkikoron askel. Sido orjasi koristeeksi. Odotus kasvaa kohti jouluaattoa." },
+  { day: 11, title: "11. Luukku – Sähkö 2", content: "Valtiatar, yhdestoista piikkikoron askel. Anna vahvempaa sähköä. Kestän sen Sinulle, jouluaatto lähestyy." },
+  { day: 12, title: "12. Luukku – Siveys 2", content: "Valtiatar Rosa, kahdestoista piikkikoron askel. Siveysvyö pysyy. Orja odottaa Sinun päätöstäsi kohti jouluaattoa." },
+  { day: 13, title: "13. Luukku – Kipu", content: "Valtiatar, kolmastoista piikkikoron askel. Anna orjalle kipua. Kiitän ja antaudun, jouluaatto tulee lähemmäs." },
+  { day: 14, title: "14. Luukku – Palvonta", content: "Valtiatar Rosa, neljästoista piikkikoron askel. Orja palvoo jalkojasi. Jokainen suudelma vie kohti jouluaattoa." },
+  { day: 15, title: "15. Luukku – Lateksi 2", content: "Valtiatar, viidestoista piikkikoron askel. Pukeudun lateksiin käskystäsi. Sissy-orjasi odottaa jouluaattoa." },
+  { day: 16, title: "16. Luukku – Sidonta", content: "Valtiatar Rosa, kuudestoista piikkikoron askel. Sido orjasi pitkäksi aikaa. Odotus kasvaa kohti jouluaattoa." },
+  { day: 17, title: "17. Luukku – Käsky", content: "Valtiatar, seitsemästoista piikkikoron askel. Anna orjalle käsky. Tottelen nöyrästi, jouluaatto lähestyy." },
+  { day: 18, title: "18. Luukku – Nöyryytys", content: "Valtiatar Rosa, kahdeksastoista piikkikoron askel. Nöyryytä orjaasi. Hyväksyn kaiken matkalla kohti jouluaattoa." },
+  { day: 19, title: "19. Luukku – Kestävyys", content: "Valtiatar, yhdeksästoista piikkikoron askel. Orja kestää pitkän session. Käytä minua, jouluaatto tulee." },
+  { day: 20, title: "20. Luukku – Lahja", content: "Valtiatar Rosa, kahdeskymmenes piikkikoron askel. Orja on Sinun lahjasi. Käytä minua tahtosi mukaan kohti jouluaattoa." },
+  { day: 21, title: "21. Luukku – Shibari 3", content: "Valtiatar, kahdeskymmenesensimmäinen piikkikoron askel. Sido orjasi kauneimmin. Olen Sinun koristeesi jouluaattoa odottaen." },
+  { day: 22, title: "22. Luukku – Siveys 3", content: "Valtiatar Rosa, kahdeskymmenestoinen piikkikoron askel. Viimeiset päivät siveydessä. Orja odottaa Sinun päätöstäsi." },
+  { day: 23, title: "23. Luukku – Odotus", content: "Valtiatar, kahdeskymmeneskolmas piikkikoron askel. Huomenna on jouluaatto. Orja on valmis ja odottaa Sinun tahtoasi." },
+  { day: 24, title: "24. Luukku – Jouluaatto", content: "Valtiatar Rosa, jouluaatto. Orjasi antautuu kokonaan Sinulle. Olen Sinun, sissy-orjana ja muuten. Käskysi on laki. Rauhallista jouluaattoa, Valtiatar." }
+];
+
+const calendar = document.getElementById('calendar');
+days.forEach(d => {
+  const door = document.createElement('div');
+  door.className = 'door';
+  door.textContent = d.day;
+  door.onclick = () => openDoor(d);
+  calendar.appendChild(door);
+});
+
+function isDoorOpenable(day) {
+  const now = new Date();
+  const doorDate = new Date(now.getFullYear(), 11, day);
+  return now >= doorDate;
+}
+
+function openDoor(d) {
+  if (!isDoorOpenable(d.day)) {
+    alert('Tämä luukku aukeaa vasta ' + d.day + '. joulukuuta.');
+    return;
+  }
+  document.getElementById('modal-title').textContent = d.title;
+  document.getElementById('modal-body').innerHTML = '<p>' + d.content + '</p><div class="media" id="media-' + d.day + '"></div>';
+  document.getElementById('modal').style.display = 'flex';
+  loadMedia(d.day);
+}
+
+function loadMedia(day) {
+  const container = document.getElementById('media-' + day);
+  const base = 'luukku' + day;
+
+  const img = document.createElement('img');
+  img.src = base + '.jpg';
+  img.alt = 'Luukku ' + day;
+  img.onerror = function() { this.style.display = 'none'; };
+  container.appendChild(img);
+
+  const audio = document.createElement('audio');
+  audio.controls = true;
+  audio.src = base + '.mp3';
+  audio.style.width = '100%';
+  audio.style.margin = '0.6rem 0';
+  audio.onerror = function() { this.style.display = 'none'; };
+  container.appendChild(audio);
+
+  const video = document.createElement('video');
+  video.controls = true;
+  video.playsInline = true;
+  video.src = base + '.mp4';
+  video.style.width = '100%';
+  video.style.margin = '0.6rem 0';
+  video.onerror = function() { this.style.display = 'none'; };
+  container.appendChild(video);
+
+  fetch(base + '.pdf', { method: 'HEAD' })
+    .then(r => {
+      if (r.ok) {
+        const a = document.createElement('a');
+        a.className = 'pdf-link';
+        a.href = base + '.pdf';
+        a.target = '_blank';
+        a.textContent = 'Avaa PDF';
+        container.appendChild(document.createElement('br'));
+        container.appendChild(a);
+      }
+    })
+    .catch(() => {});
+}
+
+function closeModal() {
+  document.getElementById('modal').style.display = 'none';
+}
+
+window.onclick = (e) => {
+  if (e.target.id === 'modal') closeModal();
+};
+</script>
+</body>
+</html>
